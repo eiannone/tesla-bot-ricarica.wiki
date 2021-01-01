@@ -1,3 +1,5 @@
+Informazioni dettagliate qui: https://core.telegram.org/bots/webhooks
+
 # 1. Certificato TLS
 La connessione tramite webhook avviene tramite protocollo https, quindi è necessario che lo script venga eseguito su un server ospitato su un dominio dotato di certificato SSL/TLS.
 Se lo script è ospitato su un server on line, accessibile tramite protocollo https, allora non è necessario fare nulla, altrimenti deve essere installato un certificato, oppure può essere generato un certificato "self-signed".
